@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Hero Section",
+  "description": "A highly polished, full-viewport cinematic hero and streaming landing page with liquid glass aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
